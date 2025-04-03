@@ -1,1 +1,0 @@
-It would be interesting to use PowerAutomate to give more detailed response messages and return those to the user. I think this is possible, but this is still to be explored.
